@@ -1,0 +1,14 @@
+{
+  "name": "datascicmucli",
+  "version": "1.2.0",
+  "description": "Command line tools of the Data Science Research Center, Chiang Mai University: git hosting, pull requests, tasks and progress reports for DSRC projects",
+  "keywords": ["dsrc", "cli", "git", "pull-request", "project-tracker"],
+  "type": "module",
+  "bin": {
+    "datascicmucli": "bin/dsrc.js",
+    "dsrc": "bin/dsrc.js"
+  },
+  "files": ["bin", "src", "README.md"],
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED"
+}
